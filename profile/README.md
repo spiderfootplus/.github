@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="mark.svg" width="72" alt="Spiderfootplus logo">
+<img src="mark.svg" width="96" alt="Spiderfootplus logo">
 
 # Spiderfootplus
 
